@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>자연 다큐</title>
+<meta name="theme-color" content="#228b54">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="자연 다큐">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌿 자연 다큐</h1>
+  <div class="actions">
+    <button id="koOnly" class="chip small" aria-pressed="false">한국어만</button>
+    <button id="refresh" class="icon" title="새로고침">↻</button>
+    <button id="settingsBtn" class="icon" title="설정">⚙️</button>
+  </div>
+</header>
+
+<nav id="tabs"></nav>
+
+<main>
+  <div id="status"></div>
+  <div id="grid"></div>
+  <button id="more" class="more" hidden>더 보기</button>
+</main>
+
+<div id="player" class="overlay" hidden>
+  <button id="closePlayer" class="close">✕ 닫기</button>
+  <div class="frame"><iframe id="ytframe" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  <p id="playerTitle"></p>
+</div>
+
+<div id="settings" class="overlay" hidden>
+  <div class="sheet">
+    <h2>설정 (부모님용)</h2>
+    <label>YouTube API 키
+      <input id="keyInput" type="password" placeholder="AIza..." autocomplete="off">
+    </label>
+    <div class="row">
+      <button id="saveKey" class="primary">저장하고 불러오기</button>
+      <button id="clearCache">캐시 지우기</button>
+    </div>
+    <h3>연결된 채널</h3>
+    <ul id="chList"></ul>
+    <p class="hint">채널 목록은 channels.js 파일에서 바꿀 수 있어요. 잘못 연결된 채널이 있으면 그 파일에 id나 handle을 적어주세요.</p>
+    <button id="closeSettings" class="close2">닫기</button>
+  </div>
+</div>
+
+<script src="channels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
