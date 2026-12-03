@@ -29,9 +29,9 @@ window.BLOCK_RE = new RegExp(
 // strict 채널은 제목/태그에 이 단어가 하나라도 있어야 보여줘요. (동물/식물/공룡/자연 주제)
 window.NATURE_RE = new RegExp(
   [
-    "대자연|자연의|자연사|자연 다큐|생태|야생|동물|식물|곤충|바다|해양|숲|산림|정글|초원|사막|극지|남극|북극|화산|공룡|화석|선사시대",
+    "대자연|자연의|자연사|자연 다큐|생태|야생|동물|식물|곤충|바다|해양|숲|산림|정글|초원|사막|극지|남극|북극|화산|공룡|화석|선사시대|우주|행성|은하|태양계|별자리|혜성|블랙홀|달 탐사",
     "고래|상어|돌고래|펭귄|사자|호랑이|표범|치타|코끼리|기린|하마|코뿔소|악어|도마뱀|거북|개구리|조류|철새|텃새|독수리|올빼미|부엉이|늑대|여우|원숭이|침팬지|고릴라|오랑우탄|판다|캥거루|코알라|문어|오징어|해파리|산호|물고기|나비|꿀벌|말벌|벌집|개미|거미|꽃|나무|씨앗|버섯|빙하|폭포|새끼|강아지|고양이|반려동물|애니멀|동물농장",
-    "nature|wildlife|\\bwild\\b|animal|planet earth|ocean|\\bsea\\b|marine|reef|forest|jungle|rainforest|savanna|safari|desert|arctic|antarctic|polar|glacier|volcano|dinosaur|fossil|prehistoric",
+    "nature|wildlife|\\bwild\\b|animal|planet earth|ocean|\\bsea\\b|marine|reef|forest|jungle|rainforest|savanna|safari|desert|arctic|antarctic|polar|glacier|volcano|dinosaur|fossil|prehistoric|\\bspace\\b|planets?\\b|universe|galaxy|solar system|black hole|\\bcomets?\\b|\\bmoon\\b|\\bstars?\\b",
     "whale|shark|dolphin|penguin|\\blions?\\b|tigers?|leopard|cheetah|elephant|giraffe|hippo|rhino|crocodile|alligator|snake|lizard|turtle|tortoise|\\bfrogs?\\b|\\bbirds?\\b|eagle|\\bowls?\\b|\\bbears?\\b|wolf|wolves|\\bfox|monkey|\\bape|chimp|gorilla|orangutan|panda|kangaroo|koala|octopus|squid|jellyfish|coral|\\bfish|insect|butterfl|\\bbees?\\b|\\bants?\\b|spider|beetle|flower|\\bplants?\\b|\\btrees?\\b|mushroom|river|waterfall|creature|species|predator|\\bprey\\b|\\bcubs?\\b|\\bpups?\\b|\\bpets?\\b|\\bdogs?\\b|\\bcats?\\b|puppy|kitten",
   ].join("|"),
   "i"
@@ -45,4 +45,5 @@ window.CATEGORIES = [
   { id: "dino", label: "공룡", icon: "🦖", re: /공룡|화석|선사|쥐라기|dinosaur|fossil|prehistoric|jurassic|t-?rex/i },
   { id: "sea", label: "바다", icon: "🐳", re: /바다|해양|고래|상어|물고기|산호|ocean|sea|whale|shark|fish|coral|dolphin|marine|reef/i },
   { id: "insect", label: "곤충", icon: "🐞", re: /곤충|벌레|개미|나비|꿀벌|거미|insect|bug|ant|butterfly|bee|spider/i },
+  { id: "space", label: "우주", icon: "🪐", re: /우주|행성|은하|태양계|별자리|혜성|블랙홀|space|planet|universe|galaxy|solar system|black hole|comet|moon|star/i },
 ];
